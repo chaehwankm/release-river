@@ -1,56 +1,52 @@
-# Release River plan, Sun Dec 20 to Tue Dec 22 noon PT
+# Release River plan for Mon Dec 21 (submit by Tue Dec 22, 12 PM PT)
 
-Updated Sun Dec 20 (earlier versions Dec 12, 14, 16 and 18). Codegeist
-closes Tue Dec 22 at 12 PM PT (Devpost's Dec 15 and Dec 19 mails). Your
-calendar has a submit slot on Dec 22 at 10 AM.
+Updated Mon Dec 21 morning (earlier versions Dec 12, 14, 16, 18 and 20).
+Devpost closes Tue Dec 22 at 12 PM PT and says you can keep editing after
+you submit, until the close (Devpost's Dec 15 mail). Your calendar has a
+submit slot Tue at 10 AM.
 
-Where things stand on Dec 20: your old API token ended Sat Dec 19 at
-11:41 AM PT (Atlassian's Dec 17 mail), and there is no sign yet of a new
-token, Confluence on the site, or a first deploy. Everything below starts
-from that.
+Done already:
+- ✓ Private repo chaehwankm/release-river holds this folder (Dec 20).
+- ✓ New Atlassian API token made Dec 20 at 2:56 PM PT (Atlassian's mail).
 
-## Today in one sitting (about 1 hour 45 minutes)
+Not seen yet: Confluence on the site and a first deploy.
 
-Run every Forge command from inside the app folder.
+## Today
 
-| # | Step | Minutes |
+Times are a guide, starting at 9 AM. Run Forge commands from the app folder.
+
+| Time | Step | Minutes |
 | --- | --- | --- |
-| 0 | Done Dec 20: this folder is saved in the private GitHub repo chaehwankm/release-river. After step 4, commit your `app.id` change there too | 0 |
-| 1 | Make a new API token: open your Jira site yourself, profile picture > **Manage account** > **Security** > **Create and manage API tokens** > **Create API token with scopes**, app **Forge**, expiry 30 days or more. Copy it (SETUP-FIXES.md, part 3) | 5 |
-| 2 | `forge logout`, then `forge login` with your email and the new token, then `forge whoami` to check | 3 |
-| 3 | Add Confluence on the free plan, then make one space and one page (SETUP-FIXES.md, part 1). If it says it can't add the app, use `forge install --demo-site` in step 6 instead | 10 |
-| 4 | `forge create --template confluence-macro-ui-kit`, copy this folder's files over it, keep the `app.id` line it wrote, then `npm install` and `npm run build:ui` (README, steps 1 to 3) | 15 |
-| 5 | `forge lint`, then `forge deploy` | 10 |
-| 6 | `forge install` for Confluence, then `forge install -p jira` on the same site | 5 |
-| 7 | On your page, type /Release River and check that the river draws | 5 |
-| 8 | In KAN, make a fix version with about 20 work items, some done, then pick it in the macro's settings | 20 |
-| 9 | `forge deploy -e production`, then `forge install -e production` | 10 |
-| 10 | Developer Console > your app > **Distribution** > **Edit**, set **Sharing**, pick Confluence and Jira, copy the installation link | 5 |
-| 11 | Note the App ID: it's the `app.id` value in manifest.yml | 2 |
-| 12 | Open the installation link from a second account and check the river shows | 15 |
+| 9:00 | `forge logout`, `forge login` with your email and the new token, then `forge whoami` | 5 |
+| 9:05 | Add Confluence on the free plan, make one space and one page (SETUP-FIXES.md, part 1). If it can't add the app, use `forge install --demo-site` at 9:40 instead | 10 |
+| 9:15 | `forge create --template confluence-macro-ui-kit`, copy the repo's files over it, keep the `app.id` line it wrote, `npm install`, `npm run build:ui`. Commit the `app.id` change to the repo | 15 |
+| 9:30 | `forge lint`, then `forge deploy` | 10 |
+| 9:40 | `forge install` for Confluence, then `forge install -p jira` | 5 |
+| 9:45 | On your page, type /Release River and check the river draws | 5 |
+| 9:50 | In KAN, make a fix version with about 20 work items, some done, and pick it in the macro's settings | 20 |
+| 10:10 | `forge deploy -e production`, then `forge install -e production` | 10 |
+| 10:20 | Developer Console > your app > **Distribution** > **Edit**, set **Sharing**, pick Confluence and Jira, copy the installation link | 5 |
+| 10:25 | Copy the App ID (the `app.id` value in manifest.yml) | 2 |
+| 10:30 | Open the installation link from a second account and check the river shows | 15 |
+| 11:00 | Record the short video (90-second script in DEVPOST-DRAFT.md), upload to YouTube as Public, check it plays signed out | 60 |
+| 1:30 PM | Fill the Devpost form from DEVPOST-DRAFT.md: paste the link, App ID and video, answer your own questions, save | 45 |
+| Evening | Submit on Devpost. You can still edit until Tue at noon | 10 |
 
-If a step errors, SETUP-FIXES.md part 2 has the common fixes. Paste the
-error in the Release River task if it isn't there.
+**Tue Dec 22:** in your 10 AM slot, take a last look and make any edits.
+Everything is final at 12 PM PT.
 
-## The two days after
+## If the deploy runs late
 
-| Day | Do | Done when |
-| --- | --- | --- |
-| Mon Dec 21 | Record the short video (shots 3 to 7 of the script in DEVPOST-DRAFT.md, about 90 seconds), upload to YouTube as Public. Then fill in the Devpost form from DEVPOST-DRAFT.md and save a draft | Video plays signed out; every required field saved |
-| Tue Dec 22 | Last look, then submit in your 10 AM slot | Submitted before 12 PM PT |
-
-## Already cut
-
-Dark mode, animation polish, version suggestions in settings, hover details
-beyond the tooltip, the second-site test (a second account instead), the
-long video and its code shot.
+- **Past 12 PM today:** skip the second-account test and check the install
+  link on your own site. Record shots 4 to 6 only (about 60 seconds).
+- **Past 6 PM today:** fill and submit the form tonight with the link and
+  App ID, then record and add the video Tue morning before 11 AM.
+- **Still no deploy by Tue 9 AM:** Devpost needs a working app, an install
+  link and a video, so the entry can't go in without them. Paste the error
+  in the Release River task as soon as you hit it.
 
 Never cut: real Jira data, the installation link with testing steps, the
 App ID, a video that shows the app working, the Devpost form.
 
-If the app isn't deployed by the end of today, Monday morning goes to the
-sitting above, Monday afternoon to the short video, and the form moves to
-Tuesday morning before your 10 AM slot.
-
-The AI release story stays off: Forge bills every AI token and Codegeist
-gives no credits for it. The plain story covers the same need.
+Already cut: dark mode, animation polish, version suggestions, hover beyond
+the tooltip, the long video, the code shot. The AI release story stays off.

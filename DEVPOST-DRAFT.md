@@ -1,20 +1,23 @@
 # Release River: Devpost submission draft
 
-Drafted Dec 16, 2026, from Devpost's Dec 15 checklist mail and the
-Codegeist 2026 rules page. Nothing here has been submitted. Fill the
-[brackets] once the app is deployed. Only claim what you have seen working.
+Drafted Dec 16, 2026, filled further Dec 21, from Devpost's Dec 15
+checklist mail and the Codegeist 2026 rules page. Nothing here has been
+submitted. Three blanks are left for after the deploy: the installation
+link, the App ID and the video link. Everything else is ready to paste.
+Only claim what you have seen working.
 
 ## What Devpost asks for, and where it comes from
 
-| Item | Status on Dec 16 | Comes from |
+| Item | Status on Dec 21 | Comes from |
 | --- | --- | --- |
-| Forge app that uses an Atlassian product | Code ready, not deployed | Your first `forge deploy` |
-| Demo video under 5 minutes, public on YouTube | Script below | Needs the app running |
-| Installation link with testing steps | Testing steps below | Production deploy + Distribution page |
-| App ID from the Developer Console | Not yet | Made by `forge create` |
-| Description and how it meets the Forge requirement | Draft below | |
-| Category with a short explanation | Draft below | |
-| Project start date, Forge feedback, AI tools questions, survey, eligibility boxes | Yours to answer on the form | |
+| Forge app that uses an Atlassian product | Code ready and in the private repo, not deployed | Your first `forge deploy` |
+| Demo video under 5 minutes, public on YouTube | 90-second script below | Needs the app running |
+| Installation link with testing steps | Testing steps below, link blank | Production deploy + Distribution page |
+| App ID from the Developer Console | Blank | Made by `forge create` |
+| Description and how it meets the Forge requirement | Ready below | |
+| Category with a short explanation | Ready below | |
+| Project start date, Forge feedback | Drafts below for you to change | |
+| AI tools questions, survey, eligibility boxes | Yours to answer on the form | |
 
 Judging is 20% each: technical implementation, design, potential impact,
 innovation, presentation (rules page). The rules ask for a working app,
@@ -66,8 +69,8 @@ pick a Jira project and a fix version, and it draws that release as a river:
 runs inside Confluence as a macro and integrates with Jira on the same site
 through Forge's cross-product support.
 
-**What's next.** [Only keep what you plan: a story written with Forge LLMs,
-several fix versions side by side, a timeline mode.]
+**What's next.** Compare several fix versions side by side, and show how a
+release filled up over time. [Change or cut this to what you actually plan.]
 
 ## Category
 
@@ -82,13 +85,31 @@ prizes each need extra modules or a listing that Release River doesn't have.]
 
 Yes. All code was written from Dec 10, 2026. [Change if you started earlier.]
 
+**Project start date for the form:** Dec 10, 2026.
+
+## Forge feedback (draft, in your words)
+
+[A starting point from what happened during the build; keep only what's
+true for you.] Getting started was quick with the Confluence macro template
+and Custom UI. Two things slowed me down: my first API token expired after
+a week mid-build, so the CLI stopped working until I made a new one, and
+adding Confluence to a site that started with Jira only wasn't obvious.
+Clearer notice of token expiry in the CLI would help.
+
+## Code link
+
+The repo chaehwankm/release-river is private, so judges can't open it. If
+the form asks for a code link, leave it out, or make the repo public before
+you submit (your call).
+
 ---
 
 ## Testing instructions (for judges)
 
 **Installation link:** [paste the link from Developer Console > your app >
 Distribution]
-**App ID:** [paste from Developer Console]
+**App ID:** [paste the `app.id` value from manifest.yml]
+**Video:** [paste the YouTube link]
 
 You need an Atlassian cloud site where you are a site admin, with
 **Confluence** and **Jira** (both free plans work).
@@ -135,3 +156,20 @@ Record at 1080p with your own Confluence and Jira site. Speak over each shot.
 
 Before uploading: check it plays signed out, set it to Public, and keep it
 under 5 minutes.
+
+
+---
+
+## Short video script (about 90 seconds, for Dec 21)
+
+Uses shots 3 to 7 of the script above, with a one-line opening.
+
+| # | Time | Screen | Say |
+| --- | --- | --- | --- |
+| A | 0:00-0:08 | The Confluence page, empty | "Release River shows the live state of a Jira release right on a Confluence page." |
+| B | 0:08-0:25 | Type /Release River, insert it; sample river appears | "It's a Forge macro. Insert it and you get a sample straight away." |
+| C | 0:25-0:45 | Settings: type KAN, pick the fix version, save | "Point it at a Jira project and fix version." |
+| D | 0:45-1:10 | The real river; hover a stream; the lake count; the story underneath | "Each work item is a stream. Done ones join the river, open ones are still flowing in, and the story underneath sums it up." |
+| E | 1:10-1:30 | Move a work item to Done in Jira, reload, the stream joins | "It's live. Finish an issue in Jira and it joins the river." |
+
+Before uploading: check it plays signed out and set it to Public.
