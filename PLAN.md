@@ -9,13 +9,13 @@ Where things stand on Dec 20: your old API token ended Sat Dec 19 at
 token, Confluence on the site, or a first deploy. Everything below starts
 from that.
 
-## Today in one sitting (about 1 hour 50 minutes)
+## Today in one sitting (about 1 hour 45 minutes)
 
 Run every Forge command from inside the app folder.
 
 | # | Step | Minutes |
 | --- | --- | --- |
-| 0 | Before any deploy: switch GitHub to busnowforver-png at Connect GitHub and add the Claude GitHub App there, then tell me in the Release River task. I'll make the private Release River repo and push this folder, so the code is saved before it goes to Atlassian | 5 |
+| 0 | Done Dec 20: this folder is saved in the private GitHub repo chaehwankm/release-river. After step 4, commit your `app.id` change there too | 0 |
 | 1 | Make a new API token: open your Jira site yourself, profile picture > **Manage account** > **Security** > **Create and manage API tokens** > **Create API token with scopes**, app **Forge**, expiry 30 days or more. Copy it (SETUP-FIXES.md, part 3) | 5 |
 | 2 | `forge logout`, then `forge login` with your email and the new token, then `forge whoami` to check | 3 |
 | 3 | Add Confluence on the free plan, then make one space and one page (SETUP-FIXES.md, part 1). If it says it can't add the app, use `forge install --demo-site` in step 6 instead | 10 |
