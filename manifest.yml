@@ -1,0 +1,35 @@
+# Release River: a Confluence macro that draws a release as a river.
+# Keep the app id that `forge create` wrote for you (see the guide, step 3).
+modules:
+  macro:
+    - key: release-river
+      resource: river-ui
+      resolver:
+        function: resolver
+      title: Release River
+      description: Draws a release as a river, with Jira issues flowing in as streams.
+      layout: block
+      config:
+        resource: river-config
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: river-ui
+    path: static/river/build
+  - key: river-config
+    path: static/config/build
+permissions:
+  scopes:
+    - read:jira-work
+app:
+  id: "ari:cloud:ecosystem::app/REPLACE-WITH-YOUR-APP-ID"
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  compatibility:
+    confluence:
+      required: true
+    jira:
+      required: false

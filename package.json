@@ -1,0 +1,14 @@
+{
+  "name": "release-river",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Codegeist 2026 entry: a Confluence macro that draws a release as a river.",
+  "main": "src/index.js",
+  "scripts": {
+    "build:ui": "npm --prefix static/river install && npm --prefix static/river run build && npm --prefix static/config install && npm --prefix static/config run build",
+    "lint": "forge lint"
+  },
+  "dependencies": {
+    "@forge/resolver": "^2.0.2"
+  }
+}
