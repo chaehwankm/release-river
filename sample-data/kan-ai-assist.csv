@@ -1,0 +1,21 @@
+Summary,Issue Type,Status,Fix Version
+"Connect to the Claude API through a Forge resolver",Task,Done,v1.0 AI Assist
+"Summarize a Jira issue in one paragraph",Story,Done,v1.0 AI Assist
+"Suggest labels for new work items",Story,Done,v1.0 AI Assist
+"Store model replies per issue for reuse",Task,Done,v1.0 AI Assist
+"Draft release notes from the fix version",Story,Done,v1.0 AI Assist
+"Summaries cut off after 200 words",Bug,Done,v1.0 AI Assist
+"Detect duplicate bug reports",Story,Done,v1.0 AI Assist
+"Limit model calls per site",Task,Done,v1.0 AI Assist
+"Korean issues get English summaries",Bug,Done,v1.0 AI Assist
+"Show a confidence score beside each suggestion",Story,Done,v1.0 AI Assist
+"Let admins turn AI features off per project",Story,Done,v1.0 AI Assist
+"Predict the release date from the flow so far",Story,In progress,v1.0 AI Assist
+"Risk score for each open issue",Story,In progress,v1.0 AI Assist
+"Model reply times out on large fix versions",Bug,In progress,v1.0 AI Assist
+"Check issue text for prompt injection",Task,In progress,v1.0 AI Assist
+"Ask questions about a release in chat",Story,To do,v1.0 AI Assist
+"Suggestions ignore the issue priority",Bug,To do,v1.0 AI Assist
+"Cost dashboard for AI usage",Story,To do,v1.0 AI Assist
+"Evaluation set of 50 past releases",Task,To do,v1.0 AI Assist
+"Tooltip text overflows on small screens",Bug,To do,v1.0 AI Assist
