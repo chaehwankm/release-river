@@ -1,52 +1,49 @@
-# Release River plan for Mon Dec 21 (submit by Tue Dec 22, 12 PM PT)
+# Release River plan for Tue Dec 22 (Devpost closes at 12 PM PT)
 
-Updated Mon Dec 21 morning (earlier versions Dec 12, 14, 16, 18 and 20).
-Devpost closes Tue Dec 22 at 12 PM PT and says you can keep editing after
-you submit, until the close (Devpost's Dec 15 mail). Your calendar has a
-submit slot Tue at 10 AM.
+Updated Mon Dec 21, 7:30 PM PT. Devpost closes Tue Dec 22 at 12 PM PT, and
+you can keep editing after you submit until then (Devpost's Dec 15 mail).
+Your calendar has a submit slot Tue at 10 AM.
 
-Done already:
-- ✓ Private repo chaehwankm/release-river holds this folder (Dec 20).
-- ✓ New Atlassian API token made Dec 20 at 2:56 PM PT (Atlassian's mail).
+Done:
+- ✓ Private repo chaehwankm/release-river (Dec 20)
+- ✓ New API token (Dec 20) and Forge signed in (step 1, Dec 21, 1:07 PM)
+- ✓ Confluence added to your site (step 2, Dec 21, 1:25 PM)
 
-Not seen yet: Confluence on the site and a first deploy.
+Not seen yet: the app ID in the repo (manifest.yml still has the
+placeholder), and a deploy.
 
-## Today
+## Tonight, if you can (about 40 minutes)
 
-Times are a guide, starting at 9 AM. Run Forge commands from the app folder.
+Steps 3 to 5 below. Finishing them tonight leaves Tuesday morning for the
+video and the form.
+
+## Tuesday morning
+
+Run Forge commands inside the release-river folder.
 
 | Time | Step | Minutes |
 | --- | --- | --- |
-| 9:00 | `forge logout`, `forge login` with your email and the new token, then `forge whoami` | 5 |
-| 9:05 | Add Confluence on the free plan, make one space and one page (SETUP-FIXES.md, part 1). If it can't add the app, use `forge install --demo-site` at 9:40 instead | 10 |
-| 9:15 | `forge create --template confluence-macro-ui-kit`, copy the repo's files over it, keep the `app.id` line it wrote, `npm install`, `npm run build:ui`. Commit the `app.id` change to the repo | 15 |
-| 9:30 | `forge lint`, then `forge deploy` | 10 |
-| 9:40 | `forge install` for Confluence, then `forge install -p jira` | 5 |
-| 9:45 | On your page, type /Release River and check the river draws | 5 |
-| 9:50 | In KAN, make a fix version with about 20 work items, some done, and pick it in the macro's settings | 20 |
-| 10:10 | `forge deploy -e production`, then `forge install -e production` | 10 |
-| 10:20 | Developer Console > your app > **Distribution** > **Edit**, set **Sharing**, pick Confluence and Jira, copy the installation link | 5 |
-| 10:25 | Copy the App ID (the `app.id` value in manifest.yml) | 2 |
-| 10:30 | Open the installation link from a second account and check the river shows | 15 |
-| 11:00 | Record the short video (90-second script in DEVPOST-DRAFT.md), upload to YouTube as Public, check it plays signed out | 60 |
-| 1:30 PM | Fill the Devpost form from DEVPOST-DRAFT.md: paste the link, App ID and video, answer your own questions, save | 45 |
-| Evening | Submit on Devpost. You can still edit until Tue at noon | 10 |
+| 7:30 | **Step 3:** `forge register` (name it Release River), `npm install`, `npm run build:ui`, then commit and push manifest.yml | 15 |
+| 7:45 | **Step 4:** `forge lint`, then `forge deploy` | 10 |
+| 7:55 | **Step 5:** `forge install` for Confluence, then `forge install -p jira` | 5 |
+| 8:00 | In KAN, create the version v1.0 AI Assist and import sample-data/kan-ai-assist.csv (20 work items). Fix any statuses the import missed: 11 Done, 4 In progress | 20 |
+| 8:20 | Insert /Release River on your page, open its settings, type KAN, pick v1.0 AI Assist, check the river and story | 10 |
+| 8:30 | `forge deploy -e production`, `forge install -e production`, then Developer Console > your app > **Distribution** > **Edit** > **Sharing**, copy the installation link. Copy the App ID from manifest.yml | 15 |
+| 8:45 | Film the five shots from the Release River video storyboard, upload to YouTube as Public, check it plays signed out | 45 |
+| 9:30 | Fill the Devpost form from DEVPOST-DRAFT.md and paste the link, App ID and video | 30 |
+| 10:00 | Submit in your calendar slot | 10 |
+| 10:10 to 12:00 | Buffer: open the entry signed out, check the video and link, fix anything | |
 
-**Tue Dec 22:** in your 10 AM slot, take a last look and make any edits.
-Everything is final at 12 PM PT.
+## If the deploy fails
 
-## If the deploy runs late
+- **Still failing at 9:00:** paste the error in the Release River task. Skip
+  the CSV import and make 5 work items by hand in v1.0 AI Assist instead.
+- **Working by 9:30 but late:** film shots B to D only (about 60 seconds),
+  skip the second-account check, and submit by 11:00.
+- **Still no deploy at 10:30:** Devpost needs a working app, an install link
+  and a video. Whether to submit without them is your call. Submit by 11:30
+  either way, so a slow form doesn't miss noon.
 
-- **Past 12 PM today:** skip the second-account test and check the install
-  link on your own site. Record shots 4 to 6 only (about 60 seconds).
-- **Past 6 PM today:** fill and submit the form tonight with the link and
-  App ID, then record and add the video Tue morning before 11 AM.
-- **Still no deploy by Tue 9 AM:** Devpost needs a working app, an install
-  link and a video, so the entry can't go in without them. Paste the error
-  in the Release River task as soon as you hit it.
-
-Never cut: real Jira data, the installation link with testing steps, the
-App ID, a video that shows the app working, the Devpost form.
-
-Already cut: dark mode, animation polish, version suggestions, hover beyond
-the tooltip, the long video, the code shot. The AI release story stays off.
+Never cut: real Jira data read live by the macro, the installation link
+with testing steps, the App ID, a video that shows the app working, the
+Devpost form.
